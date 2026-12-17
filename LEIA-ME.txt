@@ -1,0 +1,13 @@
+KWANZAPRO — PACOTE PWA
+
+Este pacote mantém o sistema original e acrescenta os ficheiros necessários para instalação como aplicação Web (PWA).
+
+PUBLICAÇÃO SIMPLES COM GITHUB PAGES:
+1. Crie um repositório público no GitHub.
+2. Envie os quatro ficheiros desta pasta para a raiz do repositório: index.html, manifest.json, sw.js e icon.svg.
+3. No repositório, abra Settings > Pages.
+4. Em Build and deployment, escolha Deploy from a branch; branch main e pasta /(root); Save.
+5. Aguarde a publicação e abra o endereço https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/ no Chrome do Android.
+6. No menu ⋮ do Chrome, toque em Instalar app ou Adicionar ao ecrã principal.
+
+NOTA: O pacote é uma PWA instalável, não um APK. A primeira publicação exige internet. Recursos externos usados pelo sistema (bibliotecas e fontes) continuam a precisar de internet.
